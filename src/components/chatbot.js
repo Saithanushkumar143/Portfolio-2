@@ -39,17 +39,18 @@ export function initChatbot() {
           <div class="message-content">
             Hi! I am <strong>Naina</strong>, YEGOTI SAI THANUSH KUMAR's AI assistant. 🤖✨
             <br><br>
-            I can tell you about Sai's AI-IoT solutions, **n8n automation workflows**, college leadership roles, and technical skills. How can I help you today?
+            I can tell you about Sai's Python & full-stack apps, <strong>n8n automation workflows</strong>, internships, certifications, leadership roles, and skills. How can I help you today?
           </div>
         </div>
       </div>
 
       <div class="chatbot-suggestions">
         <button class="suggest-btn" data-query="who">Who is Sai?</button>
-        <button class="suggest-btn" data-query="n8n">n8n & Naina Agent</button>
-        <button class="suggest-btn" data-query="sih">Smart Pilgrimage System</button>
-        <button class="suggest-btn" data-query="bank">BankEye 360</button>
-        <button class="suggest-btn" data-query="president">Student Club Leadership</button>
+        <button class="suggest-btn" data-query="skills">Skills</button>
+        <button class="suggest-btn" data-query="n8n">NAINA & n8n</button>
+        <button class="suggest-btn" data-query="chronic">Chronic Disease App</button>
+        <button class="suggest-btn" data-query="certifications">Certifications</button>
+        <button class="suggest-btn" data-query="contact">Contact & GitHub</button>
       </div>
 
       <form id="chatbot-form" class="chatbot-input-area">
@@ -177,9 +178,11 @@ export function initChatbot() {
     // 1. Who is Sai?
     if (q.includes('who') || q.includes('about') || q.includes('profile') || q === 'who is sai?') {
       return `
-        <strong>YEGOTI SAI THANUSH KUMAR</strong> is a highly motivated B.Tech Computer Science student (2023 - 2027) majoring in <strong>IoT</strong> at Seshadri Rao Gudlavalleru Engineering College. 
+        <strong>YEGOTI SAI THANUSH KUMAR</strong> is a motivated B.Tech (IoT) student (2023 – 2027, <strong>CGPA 8.68/10</strong>) at Seshadri Rao Gudlavalleru Engineering College.
         <br><br>
-        He is an AI/ML and IoT enthusiast skilled in <strong>Python</strong>, **n8n automation workflows**, and **Computer Vision**. He currently serves as the **President** of PATRIOT student club!
+        He works as a <strong>Python, Software, AI & Automation Developer</strong> building API-driven apps with Flask, MongoDB, Supabase, Gemini & Groq LLMs, <strong>n8n automation workflows</strong>, and <strong>Computer Vision</strong>. He also serves as <strong>President</strong> of PATRIOT, the IoT student association!
+        <br><br>
+        <strong>Languages:</strong> ${resumeData.personalInfo.languages.join(', ')}
       `;
     }
 
@@ -219,15 +222,51 @@ export function initChatbot() {
       `;
     }
 
-    // 5. Leadership: Patriot President & IETE VP
-    if (q.includes('president') || q.includes('leadership') || q.includes('club') || q.includes('patriot') || q.includes('iete') || q.includes('gdsc')) {
+    // 5. Leadership & Internships
+    if (q.includes('president') || q.includes('leadership') || q.includes('club') || q.includes('patriot') || q.includes('iete') || q.includes('gdsc') || q.includes('intern') || q.includes('smartbridge') || q.includes('vlsi')) {
       return `
-        👑 <strong>Sai's Student Leadership Roles:</strong>
+        👑 <strong>Internships & Leadership Roles:</strong>
         <ul>
-          <li><strong>President (PATRIOT – SRGEC)</strong> [Apr 2026 – Present]: Leading the IoT student association, organizing smart hackathons, and technical bootcamps.</li>
-          <li><strong>Vice President (IETE Forum)</strong> [Mar 2025 – Mar 2026]: Led departmental workshops and student integration programs.</li>
-          <li><strong>AI/ML Member (GDSC – SRGEC)</strong> [Dec 2024 – Sept 2025]: Worked on machine learning workflows.</li>
-          <li><strong>Executive Member (IETE Forum)</strong> [Aug 2024 – Mar 2025]: Managed study groups and event coordination.</li>
+          <li><strong>AI & ML Intern (SmartBridge)</strong> [2026]: ML workflows & AI/ML applications using Google Cloud & Salesforce Trailhead.</li>
+          <li><strong>President (PATRIOT – SRGEC)</strong> [Apr 2026 – Present]: Leading the IoT student association, workshops & hackathons.</li>
+          <li><strong>Vice President (IETE Student Forum)</strong> [Mar 2025 – Mar 2026]: Led technical activities & student engagement.</li>
+          <li><strong>AI/ML Team Member (GDSC – SRGEC)</strong> [Dec 2024 – Sep 2025]: Collaborated on ML bootcamps & AI workflows.</li>
+          <li><strong>Executive Member (IETE Student Forum)</strong> [Aug 2024 – Mar 2025]: Coordinated seminars & technical events.</li>
+          <li><strong>VLSI Design Intern (Skill Dzire)</strong> [2024 Summer]: Verilog HDL, digital logic design & FPGA simulation.</li>
+        </ul>
+      `;
+    }
+
+    // 5b. Chronic Disease Forecasting System
+    if (q.includes('chronic') || q.includes('disease') || q.includes('forecast') || q.includes('prophet') || q.includes('streamlit')) {
+      const cProj = resumeData.projects.find(p => p.title.includes('Chronic Disease'));
+      return `
+        📊 <strong>${cProj.title}</strong>:
+        <br><br>
+        ${cProj.desc}
+        <br><br>
+        💻 <a href="${cProj.github}" target="_blank" rel="noopener noreferrer" class="chat-link">View on GitHub</a>
+      `;
+    }
+
+    // 5c. JARVIS & AURA UX
+    if (q.includes('jarvis') || q.includes('aura') || q.includes('template')) {
+      const jProj = resumeData.projects.find(p => p.title.includes('J.A.R.V.I.S.'));
+      return `
+        🎙️ <strong>${jProj.title}</strong>:
+        <br><br>
+        ${jProj.desc}
+        <br><br>
+        🌐 <a href="${jProj.link}" target="_blank" rel="noopener noreferrer" class="chat-link">Visit AURA UX (auraux.vercel.app)</a>
+      `;
+    }
+
+    // 5d. Certifications & Achievements
+    if (q.includes('cert') || q.includes('sap') || q.includes('abap') || q.includes('award') || q.includes('achieve') || q.includes('bootcamp') || q.includes('tensorflow')) {
+      return `
+        🏆 <strong>Certifications & Achievements:</strong>
+        <ul>
+          ${resumeData.certifications.map(c => `<li><strong>${c.title}</strong> — ${c.issuer} (${c.date})</li>`).join('')}
         </ul>
       `;
     }
@@ -240,54 +279,62 @@ export function initChatbot() {
         <br><br>
         ${kProj.desc}
         <br><br>
-        🌐 <a href="${kProj.link}" target="_blank" class="chat-link">Explore KurukshetraMind Site</a>
+        🌐 <a href="${kProj.link}" target="_blank" rel="noopener noreferrer" class="chat-link">Live Demo</a> &bull;
+        💻 <a href="${kProj.github}" target="_blank" rel="noopener noreferrer" class="chat-link">GitHub Repo</a>
       `;
     }
 
-    // 7. Skills & Python
-    if (q.includes('skill') || q.includes('python') || q.includes('prompt') || q.includes('languages') || q.includes('coding') || q.includes('tech')) {
+    // 7. Skills & Python (No percentages!)
+    if (q.includes('skill') || q.includes('python') || q.includes('prompt') || q.includes('languages') || q.includes('coding') || q.includes('tech') || q.includes('stack')) {
       return `
-        💻 <strong>Sai's Technical Arsenal:</strong>
+        💻 <strong>Sai's Technical Skills:</strong>
         <ul>
-          <li><strong>Python:</strong> Scripting, data analysis, app development (90%)</li>
-          <li><strong>n8n Automation:</strong> API workflows, conversational triggers (92%)</li>
-          <li><strong>Prompt Engineering:</strong> SOTA LLM inputs optimization (95%)</li>
-          <li><strong>Web Dev:</strong> HTML, CSS, JavaScript, Flask, MongoDB (90%)</li>
-          <li><strong>C Programming:</strong> Core memory management & algorithms (85%)</li>
-          <li><strong>Machine Learning:</strong> YOLOv8 Computer Vision, TensorFlow (80%)</li>
+          <li><strong>Programming:</strong> ${resumeData.skills.programming.join(', ')}</li>
+          <li><strong>Web & Backend:</strong> ${resumeData.skills.webAndBackend.join(', ')}</li>
+          <li><strong>Databases:</strong> ${resumeData.skills.databases.join(', ')}</li>
+          <li><strong>AI & Data:</strong> ${resumeData.skills.aiAndData.join(', ')}</li>
+          <li><strong>Automation:</strong> ${resumeData.skills.automation.join(', ')}</li>
+          <li><strong>Tools & Deployment:</strong> ${resumeData.skills.tools.join(', ')}</li>
         </ul>
       `;
     }
 
     // 8. Education
     if (q.includes('education') || q.includes('college') || q.includes('btech') || q.includes('gudlavalleru') || q.includes('cgpa') || q.includes('school')) {
-      const btech = resumeData.education[0];
       return `
         🎓 <strong>Sai's Academic Foundation:</strong>
         <br><br>
-        🏫 <strong>B.Tech in IoT (2023 - 2027):</strong><br>
-        ${btech.institution} | Current Grade: <strong>${btech.score}</strong>
+        🏫 <strong>B.Tech – Internet of Things (2023 – 2027):</strong><br>
+        Seshadri Rao Gudlavalleru Engineering College | CGPA: <strong>8.68/10</strong>
         <br><br>
-        🏫 <strong>Intermediate Narrayana College (2021 - 2023):</strong> Grade: <strong>94%</strong>
+        🏫 <strong>Intermediate – MPC (2021 – 2023):</strong><br>
+        Narayana Junior College, Visakhapatnam | Grade: <strong>94%</strong>
         <br><br>
-        🏫 <strong>SSC Class X (2021):</strong> Holy Cross School | Grade: <strong>99%</strong>
+        🏫 <strong>SSC Class X (2021):</strong><br>
+        Holy Cross EM School, Seethanagaram | Grade: <strong>98%</strong>
       `;
     }
 
     // 9. Contact / Hire
-    if (q.includes('contact') || q.includes('hire') || q.includes('email') || q.includes('phone') || q.includes('reach') || q.includes('message') || q.includes('instagram') || q.includes('linkedin') || q.includes('social')) {
+    if (q.includes('contact') || q.includes('hire') || q.includes('email') || q.includes('phone') || q.includes('reach') || q.includes('message') || q.includes('instagram') || q.includes('linkedin') || q.includes('github') || q.includes('social') || q.includes('portfolio')) {
       return `
         🤝 <strong>Let's connect!</strong>
         <br><br>
         📧 <strong>Email:</strong> <a href="mailto:${resumeData.personalInfo.email}" class="chat-link">${resumeData.personalInfo.email}</a>
         <br>
         📞 <strong>Phone:</strong> ${resumeData.personalInfo.phone}
-        <br><br>
-        💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sai-thanush-kumar-yegoti-58220b299" target="_blank" class="chat-link">View Professional Profile</a>
         <br>
-        📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/user_thanush/" target="_blank" class="chat-link">@user_thanush</a>
+        📍 <strong>Location:</strong> ${resumeData.personalInfo.location}
         <br><br>
-        📍 You can also leave a message using the <strong>Contact Form</strong> on the page!
+        💻 <strong>GitHub:</strong> <a href="${resumeData.personalInfo.github}" target="_blank" rel="noopener noreferrer" class="chat-link">github.com/Saithanushkumar143</a>
+        <br>
+        💼 <strong>LinkedIn:</strong> <a href="${resumeData.personalInfo.linkedin}" target="_blank" rel="noopener noreferrer" class="chat-link">View Professional Profile</a>
+        <br>
+        🌐 <strong>Portfolio:</strong> <a href="${resumeData.personalInfo.website}" target="_blank" rel="noopener noreferrer" class="chat-link">saithanushkumarportfolio2.netlify.app</a>
+        <br>
+        📸 <strong>Instagram:</strong> <a href="${resumeData.personalInfo.instagram}" target="_blank" rel="noopener noreferrer" class="chat-link">@user_thanush</a>
+        <br><br>
+        You can also leave a message using the <strong>Contact Form</strong> on the page!
       `;
     }
 
@@ -302,15 +349,15 @@ export function initChatbot() {
     return `
       I'm not fully sure about "${escapeHTML(query)}", but here are a few things you can ask me:
       <br><br>
-      • "What is his **B.Tech CGPA**?"
+      • "What is his <strong>B.Tech CGPA</strong>?"
       <br>
-      • "Tell me about his **n8n automation** skills"
+      • "Tell me about his <strong>technical skills</strong>"
       <br>
-      • "What is the **Smart Pilgrimage System**?"
+      • "What is the <strong>Chronic Disease Forecasting System</strong>?"
       <br>
-      • "Tell me about his **President** leadership role"
+      • "Tell me about his <strong>certifications & achievements</strong>"
       <br>
-      • "How can I **contact** him?"
+      • "What is his <strong>GitHub</strong> or how can I <strong>contact</strong> him?"
     `;
   }
 }

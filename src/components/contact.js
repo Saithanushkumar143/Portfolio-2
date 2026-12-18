@@ -117,7 +117,7 @@ export function initContactForm() {
       setTimeout(() => {
         setLoading(false);
         showWarning('Slack Webhook URL is not configured yet. Opening email client with your message...');
-        const mailtoUrl = `mailto:yegotisaithanushkumar143@gmail.com?subject=${encodeURIComponent('[Portfolio] ' + subject)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
+        const mailtoUrl = `mailto:yegotisaithanushkumar2311@gmail.com?subject=${encodeURIComponent('[Portfolio] ' + subject)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
         window.location.href = mailtoUrl;
       }, 1000);
 
@@ -127,7 +127,7 @@ export function initContactForm() {
       showError('Failed to send message due to a connection error. Opening backup mail client...');
       
       // Secondary fallback
-      const mailtoUrl = `mailto:yegotisaithanushkumar143@gmail.com?subject=${encodeURIComponent('[Portfolio] ' + subject)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
+      const mailtoUrl = `mailto:yegotisaithanushkumar2311@gmail.com?subject=${encodeURIComponent('[Portfolio] ' + subject)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
       setTimeout(() => {
         window.location.href = mailtoUrl;
       }, 1500);

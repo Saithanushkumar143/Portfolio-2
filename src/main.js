@@ -214,25 +214,26 @@ document.addEventListener('DOMContentLoaded', () => {
           );
         }
 
-        // C. Skill bars and timeline cards
+        // C. Skill badges and timeline cards
         if (target.id === 'skills') {
           // Stagger timeline
           gsap.fromTo('.timeline-item', 
             { opacity: 0, x: -30 }, 
-            { opacity: 1, x: 0, stagger: 0.25, ease: 'power3.out', duration: 0.8 }
+            { opacity: 1, x: 0, stagger: 0.2, ease: 'power3.out', duration: 0.8 }
           );
 
-          // Fill up skill progress bars
-          const progressFills = target.querySelectorAll('.progress-bar-fill');
-          progressFills.forEach(fill => {
-            const targetWidth = fill.getAttribute('data-width');
-            fill.style.width = targetWidth;
-          });
-
-          // Stagger tool badges
+          // Stagger skill/tool badges
           gsap.fromTo('.tool-badge', 
-            { opacity: 0, scale: 0.8 }, 
-            { opacity: 1, scale: 1, stagger: 0.05, ease: 'back.out(1.5)', duration: 0.6 }
+            { opacity: 0, scale: 0.85 }, 
+            { opacity: 1, scale: 1, stagger: 0.025, ease: 'back.out(1.4)', duration: 0.5 }
+          );
+        }
+
+        // C2. Certifications & Achievements
+        if (target.id === 'certifications') {
+          gsap.fromTo('.achievement-card', 
+            { opacity: 0, y: 35 }, 
+            { opacity: 1, y: 0, stagger: 0.15, ease: 'power3.out', duration: 0.7 }
           );
         }
 
@@ -262,6 +263,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('.stats'),
     document.getElementById('projects'),
     document.getElementById('skills'),
+    document.getElementById('certifications'),
     document.getElementById('contact')
   ];
 
@@ -272,7 +274,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 6. Interactive 3D Card Tilt Effect
   // Applies standard 3D depth tilt transformation to cards on mouse hover coordinates
   function init3DTiltEffect() {
-    const targetCards = document.querySelectorAll('.timeline-card, .project-card, .stat-card, .contact-card, .contact-info-card');
+    const targetCards = document.querySelectorAll('.timeline-card, .project-card, .stat-card, .achievement-card, .contact-card, .contact-info-card');
 
     targetCards.forEach(card => {
       // Add smooth transform transition behavior

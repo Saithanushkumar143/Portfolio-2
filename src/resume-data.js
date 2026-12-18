@@ -1,54 +1,72 @@
 export const resumeData = {
   personalInfo: {
     name: "YEGOTI SAI THANUSH KUMAR",
-    title: "AI & IoT Full-Stack Developer",
-    location: "Visakhapatnam, India",
+    title: "Python Developer | Software Developer | AI & Automation Developer | AI & IoT Full-Stack Developer",
+    location: "Visakhapatnam, Andhra Pradesh, India",
     phone: "+91 9182248301",
-    email: "yegotisaithanushkumar143@gmail.com",
-    github: "#",
+    email: "yegotisaithanushkumar2311@gmail.com",
+    github: "https://github.com/Saithanushkumar143",
     linkedin: "https://www.linkedin.com/in/sai-thanush-kumar-yegoti-58220b299",
     instagram: "https://www.instagram.com/user_thanush/",
-    website: "https://saithanushkumarportfolio.netlify.app",
-    summary: "AI and IoT enthusiast with hands-on experience in developing intelligent systems using Python, Computer Vision, automation workflows, and modern AI tools. Passionate about building futuristic solutions inspired by real-world challenges, including smart surveillance systems, AI assistants, and decision-support platforms."
+    website: "https://saithanushkumarportfolio2.netlify.app",
+    languages: ["English", "Telugu"],
+    summary: "Motivated Python developer and B.Tech student (CGPA 8.68/10) who builds AI-powered, API-driven applications from design to deployment. Hands-on experience with Flask, MongoDB, REST APIs, webhooks and workflow automation, including Gemini and Groq LLM integrations, Computer Vision, and IoT systems. Delivered 5+ major projects, including a Smart India Hackathon 2025 shortlisted solution, and lead a student technical association (PATRIOT)."
   },
   education: [
     {
-      degree: "B.Tech in Computer Science (IoT)",
+      degree: "B.Tech – Internet of Things (Computer Science & IoT)",
       institution: "Seshadri Rao Gudlavalleru Engineering College",
-      duration: "2023 - 2027",
-      score: "8.81 CGPA",
+      duration: "2023 – 2027",
+      score: "8.68/10 CGPA",
       location: "Gudlavalleru"
     },
     {
-      degree: "Intermediate (AP Board)",
+      degree: "Intermediate (MPC – AP Board)",
       institution: "Narayana Junior College",
-      duration: "2021 - 2023",
+      duration: "2021 – 2023",
       score: "94%",
       location: "Visakhapatnam"
     },
     {
       degree: "SSC (Class X)",
-      institution: "Holy Cross School",
+      institution: "Holy Cross EM School",
       duration: "2021",
-      score: "99%",
+      score: "98%",
       location: "Seethanagaram"
     }
   ],
   skills: {
-    technical: [
-      { name: "Python", category: "Languages", rating: 90, desc: "Scripting, automation, data analysis, and app dev" },
-      { name: "n8n Automation", category: "AI", rating: 92, desc: "AI-powered automation workflows, API orchestration, chatbot syncs" },
-      { name: "Prompt Engineering", category: "AI", rating: 95, desc: "Optimizing prompts for LLMs (ChatGPT, Gemini, Claude)" },
-      { name: "Web Development", category: "Web", rating: 90, desc: "HTML5, CSS3, JavaScript (ES6+), Flask, responsive web" },
-      { name: "C Programming", category: "Languages", rating: 85, desc: "Data structures, memory management, core algorithms" },
-      { name: "Machine Learning", category: "AI", rating: 80, desc: "TensorFlow, computer vision (YOLOv8), predictive modeling" }
+    programming: ["Python", "JavaScript", "C"],
+    webAndBackend: ["Flask", "HTML5", "CSS3", "REST API Integration", "Webhooks", "React.js", "Node.js"],
+    databases: ["MongoDB", "MongoDB Atlas", "Supabase"],
+    aiAndData: [
+      "Gemini API",
+      "Groq API",
+      "Prompt Engineering",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Plotly",
+      "Streamlit",
+      "Prophet",
+      "YOLOv8",
+      "ByteTrack",
+      "Computer Vision",
+      "TensorFlow",
+      "Machine Learning",
+      "ReportLab"
     ],
+    automation: ["n8n", "Make.com", "Workflow Automation", "Multi-Model AI Integration"],
     tools: [
-      "n8n Workflow Engine",
-      "Git & GitHub",
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Render",
+      "Netlify",
+      "Vercel",
       "Jetson Nano AI",
       "IoT Sensors & Arduino",
-      "VS Code",
+      "VLSI Verilog",
       "Figma",
       "Photoshop & Premiere Pro",
       "Microsoft Office Suite"
@@ -64,82 +82,120 @@ export const resumeData = {
   },
   projects: [
     {
+      title: "KurukshetraMind – Full-Stack AI Web Application",
+      highlight: "Full-Stack AI Web App",
+      desc: "Built a Flask web app with user authentication, a dashboard, and personalized Mahabharata-inspired philosophical recommendations, deployed live on Render. Implemented text matching with TF-IDF, cosine similarity, and RapidFuzz; connected MongoDB Atlas for storage and Gemini API for AI-generated guidance.",
+      tags: ["Python", "Flask", "MongoDB Atlas", "Gemini API", "TF-IDF", "RapidFuzz"],
+      link: "https://project-mahabharat.onrender.com",
+      github: "https://github.com/Saithanushkumar143/PROJECT-MAHABHARAT",
+      featured: true
+    },
+    {
+      title: "NAINA – AI Assistant & Workflow Automation",
+      highlight: "n8n Automation Agent",
+      desc: "Engineered a Slack-based AI automation assistant using n8n with Groq AI as the primary model and Gemini as an automatic fallback. Connected 3 services (Slack, Google Calendar, Gmail) through APIs and webhooks; orchestrated reminders in n8n with persistent memory in Supabase for real-time productivity and task automation.",
+      tags: ["Python", "n8n", "Groq AI", "Gemini API", "Supabase", "Webhooks"],
+      link: "#",
+      featured: true
+    },
+    {
+      title: "Chronic Disease Forecasting System",
+      highlight: "AI & Data Analytics",
+      desc: "Developed an interactive Streamlit dashboard with disease prevalence charts, ML-based risk prediction, and trend forecasting using Prophet. Added Groq-powered clinical insights and PDF report export using ReportLab.",
+      tags: ["Python", "Streamlit", "Scikit-learn", "Prophet", "Plotly", "Groq AI"],
+      link: "https://github.com/Saithanushkumar143/Chronic_disease_forecasting",
+      github: "https://github.com/Saithanushkumar143/Chronic_disease_forecasting",
+      featured: true
+    },
+    {
       title: "Smart Pilgrimage Management System",
-      highlight: "SIH Shortlisted Project",
-      desc: "Shortlisted in Smart India Hackathon (SIH 2025) under the Ministry of Education’s Innovation Cell. Designed an AI + IoT solution for crowd and queue management in pilgrimage centers using Computer Vision (YOLOv8, ByteTrack), AI-based predictions, and real-time dashboards.",
-      tags: ["Computer Vision", "YOLOv8", "IoT", "ByteTrack", "Real-Time Dashboard"],
+      highlight: "SIH 2025 Shortlisted",
+      desc: "Shortlisted in Smart India Hackathon (SIH 2025) under the Ministry of Education’s Innovation Cell. Built a crowd monitoring solution with YOLOv8 detection and evaluated ByteTrack for object tracking, planning crowd density, queue management, and estimated waiting-time features for a real-time dashboard.",
+      tags: ["Python", "YOLOv8", "ByteTrack", "Computer Vision", "IoT"],
       link: "#",
       featured: true
     },
     {
-      title: "BankEye 360",
+      title: "BankEye 360 – AI-Based Banking Security System",
       highlight: "MSME Innovative Project",
-      desc: "Developed under the MSME Innovative Project Scheme. An AI-IoT powered threat detection and emergency lockdown platform for MSME banks, ATMs, and NBFCs.",
-      tags: ["Edge AI", "Jetson Nano", "IoT Sensors", "Security"],
+      desc: "Developed under the MSME Innovative Project Scheme. Conceptualized an AI-IoT powered computer vision surveillance, threat detection, and emergency lockdown platform for MSME banks, ATMs, and NBFCs with automated alert workflows and smart behavioral scoring.",
+      tags: ["Python", "Computer Vision", "Edge AI", "Jetson Nano", "IoT Sensors"],
       link: "#",
       featured: true
     },
     {
-      title: "NAINA AI Assistant",
-      highlight: "Intelligent Automation Agent",
-      desc: "Developed an AI-powered automation assistant using n8n integrating platforms such as Slack, Google APIs, calendars, email services, and AI models to automate communication, scheduling, reminders, and workflow management. Designed intelligent multi-step workflows capable of handling real-time interactions, task automation, event management, and productivity operations through conversational AI and API orchestration.",
-      tags: ["n8n Workflows", "API Orchestration", "Slack Bot", "Conversational AI"],
-      link: "#",
-      featured: true
-    },
-    {
-      title: "KurukshetraMind",
-      highlight: "Mahabharata Wisdom System",
-      desc: "An AI-powered decision support system inspired by Mahabharata, offering philosophical guidance based on epic scenarios.",
-      tags: ["Full-Stack", "Flask", "MongoDB", "Semantic Search"],
-      link: "https://kurukshetramind.netlify.app",
-      featured: true
-    },
-    {
-      title: "JARVIS AI Assistant",
-      highlight: "In Progress",
-      desc: "Inspired by the iconic AI from Iron Man, this project aims to create a multifunctional assistant capable of voice interaction, real-time data analysis, task automation, and conversational intelligence.",
-      tags: ["Python", "Voice AI", "APIs", "Automation"],
-      link: "#",
+      title: "J.A.R.V.I.S. AI Assistant & AURA UX Initiative",
+      highlight: "Voice AI & Web Templates",
+      desc: "Rebuilding a voice-enabled desktop assistant inspired by Iron Man for voice interaction, real-time data analysis, and task automation; also creating reusable business website templates and dashboards under the AURA UX Website Initiative.",
+      tags: ["Python", "Gemini API", "Voice APIs", "Web", "Automation"],
+      link: "https://auraux.vercel.app",
       featured: false
     }
   ],
   leadership: [
     {
       role: "President",
-      organization: "PATRIOT – SRGEC",
-      duration: "April 2026 – Present",
+      organization: "PATRIOT, IoT Student Association – SRGEC",
+      duration: "Apr 2026 – Present",
       location: "Gudlavalleru, Andhra Pradesh",
-      desc: "Leading the primary student association of the Department of Internet of Things (IoT) at Seshadri Rao Gudlavalleru Engineering College. Organizing technical events, workshops, innovation activities, and student engagement programs to promote practical learning, leadership, and technical collaboration among students."
+      desc: "Leading the primary student association of the Department of Internet of Things (IoT) at Seshadri Rao Gudlavalleru Engineering College. Coordinating technical workshops, events, hackathons, and student collaboration to promote practical learning and hardware-software innovation."
     },
     {
       role: "Vice President",
       organization: "IETE Student Forum – SRGEC",
-      duration: "March 2025 – March 2026",
+      duration: "Mar 2025 – Mar 2026",
       location: "Gudlavalleru, Andhra Pradesh",
-      desc: "Led technical initiatives, workshops, and peer learning activities while coordinating student engagement programs and innovation-driven events. Played a key role in strengthening the forum’s technical presence and collaborative activities."
+      desc: "Led technical initiatives, coding workshops, and peer learning activities while coordinating student engagement and innovation-driven events. Strengthened the forum’s technical presence and college club collaborations."
+    },
+    {
+      role: "AI/ML Team Member",
+      organization: "Google Developer Student Clubs (GDSC) – SRGEC",
+      duration: "Dec 2024 – Sep 2025",
+      location: "Gudlavalleru, Andhra Pradesh",
+      desc: "Collaborated on AI and Machine Learning initiatives, training bootcamps, prompt hackathons, and projects involving AI tools, automation, and emerging technologies."
     },
     {
       role: "Executive Member",
       organization: "IETE Student Forum – SRGEC",
-      duration: "August 2024 – March 2025",
+      duration: "Aug 2024 – Mar 2025",
       location: "Gudlavalleru, Andhra Pradesh",
-      desc: "Contributed to organizing technical events, student activities, and knowledge-sharing sessions within the forum. Assisted in planning and executing departmental and institutional technical programs."
-    },
-    {
-      role: "AI/ML Team Member",
-      organization: "GDSC – SRGEC",
-      duration: "December 2024 – September 2025",
-      location: "Gudlavalleru, Andhra Pradesh",
-      desc: "Collaborated on AI and Machine Learning initiatives, participated in technical learning sessions, and contributed to projects involving AI tools, automation, and emerging technologies."
+      desc: "Coordinated student engagement, technical seminars, event planning, and peer study modules in C programming and logic analysis for the department forum."
     }
   ],
   internships: [
     {
+      role: "AI & Machine Learning Intern",
+      company: "SmartBridge",
+      duration: "2026",
+      desc: "Studied machine learning workflows and practical AI/ML applications using Google Cloud and Salesforce Trailhead resources."
+    },
+    {
       role: "VLSI Design Intern",
       company: "Skill Dzire",
-      duration: "2024",
+      duration: "2024 (Summer)",
       desc: "Worked on VLSI design fundamentals including digital logic design, Verilog HDL, and FPGA-based implementation. Gained exposure to EDA tools for simulation and synthesis. Developed small-scale projects demonstrating circuit optimization and design verification."
+    }
+  ],
+  certifications: [
+    {
+      title: "SAP Certified – Back-End Developer – ABAP Cloud",
+      issuer: "SAP",
+      date: "October 2026"
+    },
+    {
+      title: "Smart India Hackathon 2025 – Project Shortlisted",
+      issuer: "Ministry of Education's Innovation Cell",
+      date: "2025"
+    },
+    {
+      title: "TensorFlow 7-Day Bootcamp – Machine Learning Fundamentals",
+      issuer: "Bootcamp Certification",
+      date: "Completed"
+    },
+    {
+      title: "IETE Best ISF Award – Key Contributor",
+      issuer: "IoT Department, SRGEC",
+      date: "Award"
     }
   ]
 };
